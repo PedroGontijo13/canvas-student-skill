@@ -4,7 +4,7 @@
 Ask *"what do I have due this week?"* or *"what do I need on the final to pass Algorithms?"* and get a straight answer from your own Canvas data.
 
 [![tests](https://github.com/PedroGontijo13/canvas-student-skill/actions/workflows/tests.yml/badge.svg)](https://github.com/PedroGontijo13/canvas-student-skill/actions/workflows/tests.yml)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![deps](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
