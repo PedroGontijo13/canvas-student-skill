@@ -1,0 +1,11 @@
+{
+  "name": "canvas-student",
+  "owner": { "name": "Pedro Gontijo", "url": "https://github.com/PedroGontijo13" },
+  "plugins": [
+    {
+      "name": "canvas-student",
+      "source": "./",
+      "description": "Read-only Canvas LMS assistant for students: grades, deadlines, missing work, what-you-need-to-pass, .ics calendar and study notes."
+    }
+  ]
+}

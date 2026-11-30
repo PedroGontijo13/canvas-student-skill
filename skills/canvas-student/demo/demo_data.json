@@ -1,0 +1,49 @@
+{
+  "now": "2026-11-20T12:00:00Z",
+  "user": {"id": 1, "name": "Alex Demo"},
+  "weighted": {"101": true, "102": false, "103": false},
+  "courses": [
+    {"id": 101, "name": "Algorithms and Data Structures", "term": {"name": "Fall 2026"},
+     "enrollments": [{"computed_current_score": 81.5, "computed_final_score": 48.9}]},
+    {"id": 102, "name": "Computer Networks", "term": {"name": "Fall 2026"},
+     "enrollments": [{"computed_current_score": 92.0, "computed_final_score": 61.3}]},
+    {"id": 103, "name": "Teamwork Skills", "term": {"name": "Fall 2026"},
+     "enrollments": [{"computed_current_score": 0.0, "computed_final_score": 0.0}]}
+  ],
+  "assignment_groups": {
+    "101": [{"id": 11, "name": "Exams", "group_weight": 40}, {"id": 12, "name": "Projects", "group_weight": 50}, {"id": 13, "name": "Participation", "group_weight": 10}],
+    "102": [{"id": 21, "name": "Labs", "group_weight": 0}],
+    "103": [{"id": 31, "name": "Quizzes", "group_weight": 0}]
+  },
+  "assignments": {
+    "101": [
+      {"id": 1001, "name": "Exam 1", "assignment_group_id": 11, "points_possible": 30, "due_at": "2026-10-10T02:59:00Z", "html_url": "https://canvas.example.edu/courses/101/assignments/1001", "submission": {"score": 26, "workflow_state": "graded", "submitted_at": "2026-10-09T20:00:00Z"}},
+      {"id": 1002, "name": "Exam 2", "assignment_group_id": 11, "points_possible": 30, "due_at": "2026-11-14T02:59:00Z", "lock_at": "2026-11-14T02:59:00Z", "html_url": "https://canvas.example.edu/courses/101/assignments/1002", "submission": {"score": null, "workflow_state": "unsubmitted", "missing": true}},
+      {"id": 1003, "name": "Final Exam", "assignment_group_id": 11, "points_possible": 40, "due_at": "2026-12-06T02:59:00Z", "unlock_at": "2026-12-05T03:00:00Z", "lock_at": "2026-12-06T02:59:00Z", "html_url": "https://canvas.example.edu/courses/101/assignments/1003", "submission": {"workflow_state": "unsubmitted"}},
+      {"id": 1004, "name": "Project Stage 1", "assignment_group_id": 12, "points_possible": 10, "due_at": "2026-09-21T02:59:00Z", "html_url": "https://canvas.example.edu/courses/101/assignments/1004", "submission": {"score": 8.5, "workflow_state": "graded", "submitted_at": "2026-09-20T18:00:00Z"}},
+      {"id": 1005, "name": "Project Stage 2", "assignment_group_id": 12, "points_possible": 10, "due_at": "2026-11-23T02:59:00Z", "html_url": "https://canvas.example.edu/courses/101/assignments/1005", "submission": {"workflow_state": "unsubmitted"}},
+      {"id": 1006, "name": "Project Stage 3", "assignment_group_id": 12, "points_possible": 10, "due_at": "2026-12-10T02:59:00Z", "html_url": "https://canvas.example.edu/courses/101/assignments/1006", "submission": {"workflow_state": "unsubmitted"}},
+      {"id": 1007, "name": "Peer Review", "assignment_group_id": 13, "points_possible": 100, "due_at": "2026-11-04T02:59:00Z", "html_url": "https://canvas.example.edu/courses/101/assignments/1007", "submission": {"score": 0, "workflow_state": "graded"}}
+    ],
+    "102": [
+      {"id": 2001, "name": "Lab 1 – Subnetting", "assignment_group_id": 21, "points_possible": 10, "due_at": "2026-10-01T02:59:00Z", "html_url": "https://canvas.example.edu/courses/102/assignments/2001", "submission": {"score": 10, "workflow_state": "graded", "submitted_at": "2026-09-30T10:00:00Z"}},
+      {"id": 2002, "name": "Lab 2 – DNS server", "assignment_group_id": 21, "points_possible": 10, "due_at": "2026-11-01T02:59:00Z", "html_url": "https://canvas.example.edu/courses/102/assignments/2002", "submission": {"score": 8.4, "workflow_state": "graded", "submitted_at": "2026-10-31T10:00:00Z"}},
+      {"id": 2003, "name": "Lab 3 – Monitoring with Zabbix", "assignment_group_id": 21, "points_possible": 10, "due_at": "2026-11-27T02:59:00Z", "html_url": "https://canvas.example.edu/courses/102/assignments/2003", "submission": {"workflow_state": "unsubmitted"}}
+    ],
+    "103": [
+      {"id": 3001, "name": "Learning Check I", "assignment_group_id": 31, "points_possible": 50, "due_at": "2026-10-09T02:59:00Z", "lock_at": "2026-10-09T02:59:00Z", "html_url": "https://canvas.example.edu/courses/103/assignments/3001", "submission": {"workflow_state": "unsubmitted", "missing": true}},
+      {"id": 3002, "name": "Retake Exam", "assignment_group_id": 31, "points_possible": 100, "due_at": "2026-12-08T02:59:00Z", "unlock_at": "2026-11-24T03:00:00Z", "html_url": "https://canvas.example.edu/courses/103/assignments/3002", "submission": {"workflow_state": "unsubmitted"}}
+    ]
+  },
+  "announcements": [
+    {"context_code": "course_101", "posted_at": "2026-11-18T14:00:00Z", "title": "Final exam scope", "message": "<p>The final exam covers <b>graphs, greedy and DP</b>. Review session on Dec 2 at 7pm.</p>"},
+    {"context_code": "course_102", "posted_at": "2026-11-15T09:00:00Z", "title": "Lab 3 released", "message": "<p>Lab 3 is open. Deliver a PDF with screenshots of your Zabbix dashboard.</p>"}
+  ],
+  "modules": {
+    "103": [{"name": "Module 1: Building teams", "items": [{"type": "Page", "page_url": "what-is-teamwork"}, {"type": "Page", "page_url": "team-development"}]}]
+  },
+  "pages": {
+    "what-is-teamwork": {"title": "What is teamwork?", "body": "<p>Teamwork is the combined effort of a group to reach a <b>shared goal</b>. Key ingredients: trust, clear roles and communication.</p>"},
+    "team-development": {"title": "Team development", "body": "<p>Tuckman's stages: <b>forming, storming, norming, performing</b> and adjourning.</p>"}
+  }
+}

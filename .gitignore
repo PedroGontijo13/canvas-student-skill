@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.ics
+.env
+config.json
+.DS_Store
+tests/_tmp*

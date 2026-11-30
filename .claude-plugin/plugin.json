@@ -1,0 +1,10 @@
+{
+  "name": "canvas-student",
+  "version": "0.1.0",
+  "description": "Read-only Canvas LMS assistant for students: grades, deadlines, missing work, what-you-need-to-pass, .ics calendar and study notes.",
+  "author": { "name": "Pedro Gontijo", "url": "https://github.com/PedroGontijo13" },
+  "homepage": "https://github.com/PedroGontijo13/canvas-student-skill",
+  "repository": "https://github.com/PedroGontijo13/canvas-student-skill",
+  "license": "MIT",
+  "keywords": ["canvas", "canvas-lms", "instructure", "students", "grades", "deadlines", "claude-code", "skill"]
+}
