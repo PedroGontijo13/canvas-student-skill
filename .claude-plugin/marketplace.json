@@ -1,6 +1,10 @@
 {
   "name": "canvas-student",
-  "owner": { "name": "Pedro Gontijo", "url": "https://github.com/PedroGontijo13" },
+  "description": "Claude Code skills for students. canvas-student: a read-only Canvas LMS assistant (grades, deadlines, what-you-need-to-pass, calendar, study notes).",
+  "owner": {
+    "name": "Pedro Gontijo",
+    "url": "https://github.com/PedroGontijo13"
+  },
   "plugins": [
     {
       "name": "canvas-student",
